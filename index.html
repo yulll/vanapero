@@ -125,6 +125,7 @@ footer .l{display:flex;flex-wrap:wrap;gap:8px 22px}
  .drinks,.five,.gal{grid-template-columns:1fr 1fr}.gal{grid-auto-rows:170px}
 }
 @media(max-width:560px){.occ li,.own,form{grid-template-columns:minmax(0,1fr)}.hero .btn{width:100%}.drinks svg{height:170px}}
+.social{display:flex;gap:10px;margin-top:8px}.social a{width:46px;height:46px;padding:11px;background:var(--ink);color:#fff}.social a:hover{background:var(--deep)}
 /* textes sur toute la largeur */
 .intro,.story p,details p{max-width:none}
 .hero p,.intro,.concept p,.story p:not(.q),.occ p,.contact>div>p,details p{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:8 4 4}
@@ -297,7 +298,7 @@ footer .l{display:flex;flex-wrap:wrap;gap:8px 22px}
     <dl><dt>Téléphone</dt><dd><a href="tel:+32491308489">+32 491 30 84 89</a></dd>
       <dt>E-mail</dt><dd><a href="mailto:vanaperopro@gmail.com">vanaperopro@gmail.com</a></dd>
       <dt>Zone d’intervention</dt><dd>Genappe, Wavre, Nivelles et le Brabant wallon</dd>
-      <dt>Réseaux sociaux</dt><dd><a href="https://www.instagram.com/vanapero/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/profile.php?id=61596478591669" target="_blank" rel="noopener">Facebook</a></dd></dl>
+      <dt>Réseaux sociaux</dt><dd class="social"><a href="https://www.instagram.com/vanapero/" target="_blank" rel="noopener" aria-label="Van’Apéro sur Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596478591669" target="_blank" rel="noopener" aria-label="Van’Apéro sur Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 22v-8.6h2.9l.5-3.5h-3.4V7.700c0-1 .4-1.700 1.800-1.700H17V2.900C16.600 2.800 15.600 2.700 14.500 2.700c-2.700 0-4.400 1.600-4.400 4.500v2.700H7.100v3.500h3V22z"/></svg></a></dd></dl>
   </div>
   <form id="quote">
     <div class="f"><label for="nom">Nom et prénom</label><input id="nom" name="nom" required autocomplete="name"></div>
