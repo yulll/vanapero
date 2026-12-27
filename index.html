@@ -125,8 +125,6 @@ footer .l{display:flex;flex-wrap:wrap;gap:8px 22px}
  .drinks,.five,.gal{grid-template-columns:1fr 1fr}.gal{grid-auto-rows:170px}
 }
 @media(max-width:560px){.occ li,.own,form{grid-template-columns:minmax(0,1fr)}.hero .btn{width:100%}.drinks svg{height:170px}}
-/* à compléter : masqué en ligne. Supprimer cette ligne pour revoir les notes */
-.todo,[hidden]{display:none!important}
 /* textes sur toute la largeur */
 .intro,.story p,details p{max-width:none}
 .hero p,.intro,.concept p,.story p:not(.q),.occ p,.contact>div>p,details p{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:8 4 4}
@@ -142,7 +140,7 @@ footer .l{display:flex;flex-wrap:wrap;gap:8px 22px}
   <a class="name" href="#top">Van’Apéro</a>
   <button id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" stroke="#0d0c0a" stroke-width="1.8"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
   <div id="links">
-    <a href="#concept">Concept</a><a href="#histoire">Notre histoire</a><a href="#prestations">Prestations</a><a href="#forfaits">Forfaits</a><a href="#carte">Carte</a><a href="#galerie" hidden>Galerie</a><a href="#faq">FAQ</a>
+    <a href="#concept">Concept</a><a href="#histoire">Notre histoire</a><a href="#prestations">Prestations</a><a href="#forfaits">Forfaits</a><a href="#carte">Carte</a><a href="#galerie">Galerie</a><a href="#faq">FAQ</a>
     <a class="btn" href="#devis">Demander un devis</a>
   </div>
 </nav>
@@ -285,7 +283,7 @@ footer .l{display:flex;flex-wrap:wrap;gap:8px 22px}
   </div>
 </section>
 
-<section class="band" id="galerie" hidden>
+<section class="band" id="galerie">
   <h2>Galerie</h2>
   <p class="intro">Le bar, les verres et les bons moments.</p>
   <div class="gal"><img class="a" src="assets/quentin-juliette.jpg" alt="Portrait de Quentin et Juliette">
@@ -299,7 +297,7 @@ footer .l{display:flex;flex-wrap:wrap;gap:8px 22px}
     <dl><dt>Téléphone</dt><dd><a href="tel:+32491308489">+32 491 30 84 89</a></dd>
       <dt>E-mail</dt><dd><a href="mailto:vanaperopro@gmail.com">vanaperopro@gmail.com</a></dd>
       <dt>Zone d’intervention</dt><dd>Genappe, Wavre, Nivelles et le Brabant wallon</dd>
-      <dt hidden>Réseaux sociaux</dt><dd hidden>Instagram et Facebook <span class="todo">Liens à ajouter</span></dd></dl>
+      <dt>Réseaux sociaux</dt><dd>Instagram et Facebook <span class="todo">Liens à ajouter</span></dd></dl>
   </div>
   <form id="quote">
     <div class="f"><label for="nom">Nom et prénom</label><input id="nom" name="nom" required autocomplete="name"></div>
@@ -338,7 +336,7 @@ footer .l{display:flex;flex-wrap:wrap;gap:8px 22px}
   <div>
     <details><summary>Mentions légales</summary><p>Van’Apéro, Quentin et Juliette Van Hoe. +32 491 30 84 89, vanaperopro@gmail.com. <span class="todo">Forme juridique, adresse, numéro d’entreprise et TVA à compléter</span></p></details>
     <details><summary>Confidentialité et cookies</summary><p>Ce site ne dépose pas de cookies et n’enregistre pas les données du formulaire : votre demande part de votre propre messagerie. Les polices de caractères sont chargées depuis Google Fonts. <span class="todo">Politique complète à rédiger</span></p></details>
-    <details hidden><summary>Conditions de vente, de réservation et d’annulation</summary><p><span class="todo">À rédiger</span></p></details>
+    <details><summary>Conditions de vente, de réservation et d’annulation</summary><p><span class="todo">À rédiger</span></p></details>
   </div>
 </section>
 </main>
