@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Van'Apéro, le bar qui vient à vous</title>
-<meta name="description" content="Van'Apéro, bar mobile à cocktails et mocktails en Brabant wallon. Mariages, anniversaires, fêtes privées et événements d'entreprise. Forfaits dès 32 € par personne.">
+<meta name="description" content="Van'Apéro, bar mobile à cocktails et mocktails en Brabant wallon. Mariages, anniversaires, fêtes privées et événements d'entreprise. Cocktails sur mesure, de 32 à 52 € par personne.">
 <meta property="og:title" content="Van'Apéro, le bar qui vient à vous">
 <meta property="og:description" content="Cocktails et mocktails pour vos événements, préparés et servis sur place en Brabant wallon.">
 <meta property="og:image" content="https://yulll.github.io/vanapero/assets/logo-partage.jpg">
@@ -13,38 +13,41 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--ink:#0d0c0a;--soft:#55504a;--gold:#b8892b;--deep:#7d5a12;--field:#e8c878;--pale:#f8efd9;--line:#ddd6c8;--serif:"Bodoni Moda",Didot,"Times New Roman",serif}
+:root{color-scheme:light;--ink:#0b0a08;--soft:#3d3832;--gold:#e0a526;--deep:#a8740c;--field:#f2bf3a;--pale:#fbf3df;--line:#d9cfba;--serif:"Bodoni Moda",Didot,"Times New Roman",serif}
 *{box-sizing:border-box;min-width:0;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{background:#fff;color:var(--ink);font:16px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 img,svg{display:block;max-width:100%}img{height:auto}
 a{color:inherit}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;text-wrap:balance}
-h1{font-size:clamp(40px,4.6vw,64px)}
-h2{font-size:clamp(32px,4vw,50px);margin-bottom:20px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(44px,5.6vw,84px);letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.6vw,60px);margin-bottom:22px}
+h2::before{content:"";display:block;width:56px;height:4px;background:var(--gold);margin-bottom:18px}
 h3{font-size:25px}
 ul{list-style:none;padding:0}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .band{padding:clamp(56px,7vw,104px) max(5vw,20px,calc((100vw - 1240px)/2))}
 .intro{max-width:62ch;color:var(--soft)}
-.black{background:var(--ink);color:#fff}.black .intro{color:#cfc8bb}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--ink);color:#fff;font:600 16px Montserrat,sans-serif;text-decoration:none;border:1px solid var(--ink);cursor:pointer}
-.btn:hover{background:var(--deep);border-color:var(--deep)}
-.btn.alt{background:none;color:var(--ink)}.btn.alt:hover{background:var(--pale)}
+.black{background:var(--ink);color:#fff}.black .intro{color:#e4ddd0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--gold);color:var(--ink);font:600 15px Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:2px solid var(--gold);cursor:pointer;transition:background .15s,color .15s}
+.btn:hover{background:#fff;border-color:#fff;color:var(--ink)}
+.btn.alt{background:none;color:#fff;border-color:#fff}.btn.alt:hover{background:#fff;color:var(--ink)}
+.band:not(.black) .btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
 .todo{background:#fff3a8;color:#4d3d00;padding:1px 7px;font-size:14px}
 
-nav{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:26px;height:64px;padding:0 max(5vw,20px,calc((100vw - 1240px)/2))}
+nav{position:sticky;top:0;z-index:9;background:var(--ink);color:#fff;border-bottom:2px solid var(--gold);display:flex;align-items:center;gap:26px;height:64px;padding:0 max(5vw,20px,calc((100vw - 1240px)/2))}
 nav .name{font:500 25px var(--serif);text-decoration:none;margin-right:auto}
 nav div{display:flex;align-items:center;gap:24px}
 nav div a{text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap}
-nav div a:hover{color:var(--deep)}
-nav .btn{min-height:42px;padding:0 18px;font-size:15px}nav .btn:hover{color:#fff}
+nav div a:hover{color:var(--gold)}
+nav .btn{min-height:42px;padding:0 18px;font-size:13px}
 #burger{display:none;width:44px;height:44px;background:none;border:0;padding:10px}
 
-.hero{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);min-height:min(780px,calc(100vh - 64px))}
+.hero{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);min-height:min(780px,calc(100vh - 64px))}
 .hero>div{padding:36px 5vw 44px max(5vw,20px,calc((100vw - 1240px)/2));align-self:center}
 .hero img{width:min(330px,72%);margin:0 0 26px -8px}
-.hero p{margin:18px 0 28px;max-width:44ch;color:var(--soft);font-size:17px}
+.hero p{margin:20px 0 30px;max-width:44ch;color:#e4ddd0;font-size:18px}
+.hero h1 em{font-style:italic;color:var(--gold)}
 .hero svg{width:100%;height:100%;min-height:100%}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 
@@ -58,34 +61,23 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}nav .btn:hover{color:#fff
 .story{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);gap:clamp(28px,5vw,76px);align-items:start}
 .story figure{position:sticky;top:90px}
 .story figure img{width:100%;aspect-ratio:9/10;object-fit:cover}
-.story figcaption{margin-top:12px;color:#cfc8bb;font-size:15px}
-.story p{margin-bottom:15px;color:#e7e1d6;max-width:66ch}
-.story .q{font:400 27px/1.3 var(--serif);color:var(--field);margin:26px 0}
-.vals{display:flex;flex-wrap:wrap;gap:8px 30px;font:400 23px var(--serif);border-top:1px solid #4a453c;padding-top:20px;margin-top:26px}
+.story figcaption{margin-top:12px;color:#e4ddd0;font-size:15px}
+.story p{margin-bottom:15px;color:#f1ece3;max-width:66ch}
+.story .q{font:italic 500 30px/1.3 var(--serif);color:var(--gold);margin:26px 0}
+.vals{display:flex;flex-wrap:wrap;gap:8px 30px;font:500 24px var(--serif);color:var(--gold);border-top:1px solid #4a453c;padding-top:20px;margin-top:26px}
 
-.occ{margin-top:34px;border-top:1px solid var(--ink)}
+.occ{margin-top:34px;border-top:3px solid var(--ink)}
 .occ li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:10px 40px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.occ h3{font-size:clamp(26px,3vw,36px)}.occ p{color:var(--soft)}
+.occ h3{font-size:clamp(28px,3.4vw,42px)}.occ li:hover h3{color:var(--deep)}.occ p{color:var(--soft)}
 
-.price{background:var(--field)}.price .intro{color:#3b2d0c}
-.guests{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin:30px 0 24px;font-weight:600}
-.guests input{flex:1 1 220px;max-width:460px;height:44px;accent-color:var(--ink)}
-.guests output{font:400 34px var(--serif);min-width:2.2em}
-.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.packs article{background:#fff;padding:30px 28px;display:flex;flex-direction:column}
-.packs .p{font:400 54px/1 var(--serif);margin:18px 0 2px}.packs small{font-size:15px;color:var(--soft)}
-.packs ul{margin:20px 0;flex:1}.packs li{padding:8px 0;border-top:1px solid var(--line);font-size:15px}
-.packs .t{background:var(--pale);padding:12px 14px;margin-bottom:16px;font-size:15px}.packs .t b{display:block;font:500 27px var(--serif)}
-.notes{margin-top:24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px;font-size:15px;color:#2c2108}
-.notes b{display:block;font-weight:600}
-
-.menu h3{font-size:27px;color:var(--field);margin:44px 0 18px}
-.drinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 26px}
-.drinks svg{height:210px;width:100%;margin-bottom:14px}
-.drinks b{font:400 23px var(--serif);display:block}.drinks p{color:#cfc8bb;font-size:15px;margin-top:4px}
-.five{grid-template-columns:repeat(5,minmax(0,1fr))}
-.own{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 26px}
-
+.price{background:var(--field)}.price .intro{color:#1f1606}.price h2::before{background:var(--ink)}
+.range{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center;margin-top:30px}
+.range .big{background:var(--ink);color:#fff;padding:clamp(28px,4vw,48px)}
+.range .big small{display:block;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.range .big strong{display:block;font:500 clamp(54px,8vw,104px)/1 var(--serif);margin:14px 0 6px}
+.range .big span{color:#e4ddd0}
+.range ul li{padding:13px 0;border-bottom:1px solid #1f160633;font-weight:500}.range ul li:first-child{border-top:1px solid #1f160633}
+.range .btn{margin-top:22px;background:var(--ink);border-color:var(--ink);color:#fff}.range .btn:hover{background:#fff!important;border-color:#fff!important;color:var(--ink)!important}
 .gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:210px;gap:12px;margin-top:32px}
 .gal>*{width:100%;height:100%;object-fit:cover}
 .gal .a{grid-area:span 2/span 2;object-position:50% 25%}
@@ -110,21 +102,21 @@ details p{padding:0 34px 18px 0;color:var(--soft);max-width:68ch}
 .legal{border-top:1px solid var(--line);padding-block:44px}.legal h2{font-size:30px}
 
 footer{display:grid;grid-template-columns:auto 1fr;gap:30px 60px;align-items:center}
-footer img{width:250px}footer p{color:#cfc8bb;font-size:15px;margin-top:8px}
+footer img{width:250px}footer p{color:#e4ddd0;font-size:15px;margin-top:8px}
 footer .l{display:flex;flex-wrap:wrap;gap:8px 22px}
 
 @media(max-width:1040px){
  #burger{display:block}
- nav div{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;border-bottom:1px solid var(--line)}
+ nav div{display:none;position:absolute;top:64px;left:0;right:0;background:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;border-bottom:1px solid var(--line)}
  nav div.open{display:flex}nav div a{padding:12px 0;font-size:17px}nav .btn{margin-top:8px;min-height:50px}
 }
 @media(max-width:860px){
  .hero,.concept,.story,.contact,.faq,footer{grid-template-columns:minmax(0,1fr)}
  .hero>div{padding:26px 20px 32px}.hero svg{aspect-ratio:1;height:auto}.hero img{width:250px;margin:0 auto 26px}
- .story figure{position:static}.packs,.notes{grid-template-columns:minmax(0,1fr)}
- .drinks,.five,.gal{grid-template-columns:1fr 1fr}.gal{grid-auto-rows:170px}
+ .story figure{position:static}.range{grid-template-columns:minmax(0,1fr)}
+ .gal{grid-template-columns:1fr 1fr}.gal{grid-auto-rows:170px}
 }
-@media(max-width:560px){.occ li,.own,form{grid-template-columns:minmax(0,1fr)}.hero .btn{width:100%}.drinks svg{height:170px}}
+@media(max-width:560px){.occ li,form{grid-template-columns:minmax(0,1fr)}.hero .btn{width:100%}}
 .social{display:flex;gap:10px;margin-top:8px}.social a{width:46px;height:46px;padding:11px;background:var(--ink);color:#fff}.social a:hover{background:var(--deep)}
 footer .social{margin:16px 0 14px}footer .social a{background:var(--field);color:var(--ink)}footer .social a:hover{background:#fff}
 /* textes sur toute la largeur */
@@ -140,9 +132,9 @@ footer .social{margin:16px 0 14px}footer .social a{background:var(--field);color
 
 <nav aria-label="Navigation principale">
   <a class="name" href="#top">Van’Apéro</a>
-  <button id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" stroke="#0d0c0a" stroke-width="1.8"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
+  <button id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" stroke="#fff" stroke-width="1.8"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
   <div id="links">
-    <a href="#concept">Concept</a><a href="#histoire">Notre histoire</a><a href="#prestations">Prestations</a><a href="#forfaits">Forfaits</a><a href="#carte">Carte</a><a href="#galerie">Galerie</a><a href="#faq">FAQ</a>
+    <a href="#concept">Concept</a><a href="#histoire">Notre histoire</a><a href="#prestations">Prestations</a><a href="#tarifs">Tarifs</a><a href="#galerie">Galerie</a><a href="#faq">FAQ</a>
     <a class="btn" href="#devis">Demander un devis</a>
   </div>
 </nav>
@@ -150,10 +142,10 @@ footer .social{margin:16px 0 14px}footer .social a{background:var(--field);color
 <main>
 <header class="hero">
   <div>
-    <img src="assets/logo-noir.png" width="920" height="760" alt="Van’Apéro, mobile cocktail bar">
-    <h1>Le bar qui vient à vous</h1>
+    <img src="assets/logo-blanc.png" width="920" height="760" alt="Van’Apéro, mobile cocktail bar">
+    <h1>Le bar qui vient <em>à vous</em></h1>
     <p>Cocktails et mocktails pour vos événements, préparés et servis sur place par Quentin et Juliette. Nous nous occupons du bar, vous profitez de vos invités.</p>
-    <div class="row"><a class="btn" href="#devis">Demander un devis</a><a class="btn alt" href="#forfaits">Voir les forfaits</a></div>
+    <div class="row"><a class="btn" href="#devis">Demander un devis</a><a class="btn alt" href="#tarifs">Voir les tarifs</a></div>
   </div>
   <svg viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration : le bar mobile Van’Apéro ouvert dans un jardin, au coucher du soleil">
     <defs>
@@ -208,7 +200,7 @@ footer .social{margin:16px 0 14px}footer .social a{background:var(--field);color
     <li><b>Avec ou sans alcool</b><span>Cocktails et mocktails, préparés et servis sur place.</span></li>
     <li><b>De vrais verres</b><span>Tout est servi dans du verre, avec glace et garnitures.</span></li>
     <li><b>Des produits de qualité</b><span>Ingrédients et spiritueux choisis avec soin.</span></li>
-    <li><b>Une prestation à votre image</b><span>Certaines prestations peuvent être personnalisées.</span></li>
+    <li><b>Des cocktails sur mesure</b><span>Nous créons avec vous la carte de votre événement, jusqu’au cocktail à votre nom.</span></li>
   </ul>
 </section>
 
@@ -240,48 +232,18 @@ footer .social{margin:16px 0 14px}footer .social a{background:var(--field);color
   </ul>
 </section>
 
-<section class="band price" id="forfaits">
-  <h2>Nos forfaits, à volonté</h2>
-  <p class="intro">Cocktails et mocktails sont servis à volonté pendant toute la durée du forfait, dans le cadre d’un service responsable. Indiquez votre nombre d’invités pour estimer le budget.</p>
-  <div class="guests"><label for="g" style="margin:0;font-size:16px">Nombre d’invités</label><input id="g" type="range" min="10" max="150" value="40"><output id="go" for="g">40</output></div>
-  <div class="packs">
-    <article data-p="32" data-n="L’Apéro" data-h="2 heures"><h3>L’Apéro</h3><small>2 heures</small><div class="p">32 €</div><small>par personne</small>
-      <ul><li>3 recettes au choix : 2 cocktails et 1 mocktail</li><li>Spiritueux de qualité</li><li>Vrais verres, glace et garnitures</li><li>Installation et rangement du drinktruck</li><li>Service par Quentin et Juliette</li></ul>
-      <div class="t"></div><a class="btn" href="#devis">Choisir L’Apéro</a></article>
-    <article data-p="42" data-n="La Célébration" data-h="3 heures"><h3>La Célébration</h3><small>3 heures</small><div class="p">42 €</div><small>par personne</small>
-      <ul><li>5 recettes au choix : 3 cocktails et 2 mocktails</li><li>Spiritueux de qualité</li><li>Vrais verres, glace et garnitures</li><li>Installation et rangement du drinktruck</li><li>Service par Quentin et Juliette</li></ul>
-      <div class="t"></div><a class="btn" href="#devis">Choisir La Célébration</a></article>
-    <article data-p="52" data-n="La Prestige" data-h="4 heures"><h3>La Prestige</h3><small>4 heures</small><div class="p">52 €</div><small>par personne</small>
-      <ul><li>6 recettes au choix : 4 cocktails et 2 mocktails</li><li><b>Un cocktail signature personnalisé</b></li><li>Spiritueux de qualité</li><li>Vrais verres, glace et garnitures</li><li>Installation et rangement du drinktruck</li><li>Service par Quentin et Juliette</li></ul>
-      <div class="t"></div><a class="btn" href="#devis">Choisir La Prestige</a></article>
-  </div>
-  <div class="notes"><p><b>Minimum de facturation : 500 €</b>Il s’applique aux trois forfaits.</p><p><b>Frais de déplacement en supplément</b>Ils sont calculés selon le lieu de votre événement.</p><p><b>Une demande particulière ?</b>Décrivez-la dans le formulaire, nous l’intégrons au devis.</p></div>
-</section>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-  <g id="high"><path d="M33 52h54l-5 128H38z" fill="currentColor"/><path d="M33 52h14l3 128H38z" fill="#fff" opacity=".28"/><g fill="#fff" opacity=".45"><path d="M52 66l20-5 5 19-20 5zM46 96l19 6-6 19-19-6z"/></g><path d="M31 24h58l-7 160H38z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/></g>
-  <g id="wine"><path d="M25 62h70q-2 52-35 52T25 62z" fill="currentColor"/><path d="M25 62h13q2 40 22 52-32 0-35-52z" fill="#fff" opacity=".28"/><path d="M54 64l20-4 4 18-20 5z" fill="#fff" opacity=".45"/><path d="M29 24q-18 90 31 90t31-90zM60 114v66M36 184q24-8 48 0z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/></g>
-  <g id="mart"><path d="M22 58h76l-38 48z" fill="currentColor"/><path d="M22 58h76l-6 8H28z" fill="#fff" opacity=".5"/><path d="M10 42h100l-50 64zM60 106v74M36 184q24-8 48 0z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/></g>
-  <g id="cit"><circle r="17" fill="currentColor"/><circle r="13" fill="#fff" opacity=".75"/><path d="M0-12V12M-11-6L11 6M-11 6L11-6" stroke="currentColor" stroke-width="2.5"/></g>
-  <g id="mint" fill="#5fa052"><path d="M0 0q-22-6-20-26Q0-22 0 0z"/><path d="M0 0q22-6 20-26Q0-22 0 0z" fill="#3f7f3c"/><path d="M0 0q-12-18 0-36 12 18 0 36z" fill="#7cbb69"/></g>
-</defs></svg>
-<section class="band black menu" id="carte">
-  <h2>Notre carte de boissons</h2>
-  <p class="intro">Un aperçu de ce que nous pouvons vous servir. La sélection finale se choisit ensemble, selon votre forfait, vos goûts et la saison.</p>
-  <h3>Cocktails classiques</h3>
-  <ul class="drinks five">
-    <li><svg viewBox="8 0 112 190" preserveAspectRatio="xMinYMid" style="color:#b9cf8a"><use href="#high"/><use href="#mint" x="64" y="38"/></svg><b>Mojito</b><p>Rhum blanc, menthe fraîche, citron vert, sucre de canne, eau pétillante</p></li>
-    <li><svg viewBox="8 0 112 190" preserveAspectRatio="xMinYMid" style="color:#ef7a24"><use href="#wine"/><use href="#cit" x="88" y="30"/></svg><b>Spritz</b><p>Apéritif italien, prosecco, trait de soda, tranche d’orange</p></li>
-    <li><svg viewBox="8 0 112 190" preserveAspectRatio="xMinYMid" style="color:#f2dc9a"><use href="#high"/><path d="M70 40L84 2l14 6-20 34z" fill="#e9b52f"/><path d="M84 4l-2-4 8 2 4-2 4 8z" fill="#5fa052"/></svg><b>Piña Colada</b><p>Rhum, ananas, crème de coco</p></li>
-    <li><svg viewBox="8 0 112 190" preserveAspectRatio="xMinYMid" style="color:#5a3218"><use href="#mart"/><g fill="#2a1508"><ellipse cx="54" cy="61" rx="5" ry="3"/><ellipse cx="66" cy="61" rx="5" ry="3"/></g></svg><b>Espresso Martini</b><p>Vodka, café serré, liqueur de café</p></li>
-    <li><svg viewBox="8 0 112 190" preserveAspectRatio="xMinYMid" style="color:#cfe0dc"><use href="#wine"/><g style="color:#8fb844"><use href="#cit" x="88" y="30"/></g></svg><b>Gin Tonic</b><p>Gin, tonic, garnitures au choix</p></li>
-  </ul>
-  <div class="own">
-    <div><h3>Mocktails, sans alcool</h3><ul class="drinks" style="grid-template-columns:1fr 1fr">
-      <li><svg viewBox="8 0 112 190" preserveAspectRatio="xMinYMid" style="color:#a7d27c"><use href="#high"/><use href="#mint" x="64" y="38"/></svg><b>Virgin Mojito</b><p>Menthe, citron vert, sucre de canne, eau pétillante</p></li>
-      <li><svg viewBox="8 0 112 190" preserveAspectRatio="xMinYMid" style="color:#dd3f5b"><use href="#high"/><g style="color:#ef8a24"><use href="#cit" x="84" y="26"/></g></svg><b>Mocktail fruité</b><p>Jus de fruits, sirop et bulles</p></li></ul></div>
-    <div><h3>Cocktails signature</h3><ul class="drinks" style="grid-template-columns:1fr 1fr">
-      <li><svg viewBox="8 0 112 190" preserveAspectRatio="xMinYMid" style="color:#d9a53a"><use href="#mart"/><path d="M58 78L98 22" stroke="#e8c878" stroke-width="3"/><circle cx="84" cy="42" r="9" fill="#e8c878"/></svg><b>Le vôtre</b><p>Une création à votre nom, comprise dans le forfait La Prestige</p></li></ul></div>
+<section class="band price" id="tarifs">
+  <h2>Combien ça coûte ?</h2>
+  <p class="intro">Chaque événement est différent : nous établissons un devis sur mesure selon votre nombre d’invités, la durée du service et vos envies. Pour vous donner une idée :</p>
+  <div class="range">
+    <div class="big"><small>Cocktails et mocktails à volonté</small><strong>32 à 52 €</strong><span>par personne, selon la durée et la formule</span></div>
+    <div><ul>
+      <li>Cocktails et mocktails servis à volonté, dans le cadre d’un service responsable</li>
+      <li>Créations sur mesure, selon vos goûts et votre thème</li>
+      <li>Vrais verres, glace et garnitures</li>
+      <li>Installation, service et rangement du drinktruck</li>
+      <li>Minimum de facturation : 500 €, déplacement en supplément</li>
+    </ul><a class="btn" href="#devis">Recevoir mon devis</a></div>
   </div>
 </section>
 
@@ -309,7 +271,7 @@ footer .social{margin:16px 0 14px}footer .social a{background:var(--field);color
     <div><label for="date">Date de l’événement</label><input id="date" name="date" type="date"></div>
     <div class="f"><label for="lieu">Lieu de l’événement</label><input id="lieu" name="lieu"></div>
     <div><label for="inv">Nombre approximatif d’invités</label><input id="inv" name="inv" type="number" min="1" inputmode="numeric"></div>
-    <div><label for="duree">Durée souhaitée</label><select id="duree" name="duree"><option>À définir</option><option>2 heures (L’Apéro)</option><option>3 heures (La Célébration)</option><option>4 heures (La Prestige)</option></select></div>
+    <div><label for="duree">Durée souhaitée</label><select id="duree" name="duree"><option>À définir</option><option>2 heures</option><option>3 heures</option><option>4 heures</option><option>Plus de 4 heures</option></select></div>
     <div class="f"><label for="msg">Informations complémentaires</label><textarea id="msg" name="msg"></textarea></div>
     <div class="f"><button class="btn" type="submit">Préparer ma demande</button><p style="margin-top:10px;font-size:14px;color:var(--soft)">Votre messagerie s’ouvre avec la demande déjà remplie. Il reste à l’envoyer.</p></div>
   </form>
@@ -320,12 +282,12 @@ footer .social{margin:16px 0 14px}footer .social a{background:var(--field);color
   <div>
     <details open><summary>Dans quelle région vous déplacez-vous ?</summary><p>Principalement à Genappe, Wavre, Nivelles et dans le Brabant wallon. Votre événement est un peu plus loin ? Contactez-nous, nous étudions chaque demande.</p></details>
     <details><summary>Combien de personnes pouvez-vous servir ?</summary><p>Indiquez-nous votre nombre d’invités, même approximatif : nous vous confirmons ce qui est possible dans le devis. Pour les petits groupes, le minimum de facturation est de 500 €.</p></details>
-    <details><summary>Les boissons sont-elles comprises dans les forfaits ?</summary><p>Oui. Les cocktails, les mocktails, la glace et les garnitures sont compris, tout comme les verres et le service.</p></details>
-    <details><summary>Les cocktails sont-ils à volonté ?</summary><p>Oui, pendant toute la durée du forfait et dans le cadre d’un service responsable.</p></details>
-    <details><summary>Proposez-vous des boissons sans alcool ?</summary><p>Oui, chaque forfait comprend au moins un mocktail : un pour L’Apéro, deux pour La Célébration et La Prestige.</p></details>
-    <details><summary>Fournissez-vous les verres ?</summary><p>Oui, de vrais verres en verre, compris dans tous les forfaits.</p></details>
-    <details><summary>Peut-on choisir les cocktails ?</summary><p>Oui. Vous choisissez 3, 5 ou 6 recettes selon le forfait.</p></details>
-    <details><summary>Peut-on personnaliser un cocktail ?</summary><p>Oui. Un cocktail signature personnalisé est compris dans La Prestige. Pour les autres forfaits, parlez-nous de votre idée.</p></details>
+    <details><summary>Les boissons sont-elles comprises dans le prix ?</summary><p>Oui. Les cocktails, les mocktails, la glace et les garnitures sont compris, tout comme les verres et le service.</p></details>
+    <details><summary>Les cocktails sont-ils à volonté ?</summary><p>Oui, pendant toute la durée du service et dans le cadre d’un service responsable.</p></details>
+    <details><summary>Proposez-vous des boissons sans alcool ?</summary><p>Oui, toujours : nos mocktails sont pensés avec le même soin que nos cocktails.</p></details>
+    <details><summary>Fournissez-vous les verres ?</summary><p>Oui, de vrais verres en verre, toujours compris.</p></details>
+    <details><summary>Peut-on choisir les cocktails ?</summary><p>Oui. Nous construisons la carte ensemble : grands classiques, créations maison ou recettes imaginées pour votre événement.</p></details>
+    <details><summary>Peut-on personnaliser un cocktail ?</summary><p>Oui, c’est même notre spécialité : couleurs de votre mariage, prénom, saveurs préférées… Parlez-nous de votre idée.</p></details>
     <details><summary>Avez-vous besoin d’un accès à l’électricité ou à l’eau ?</summary><p>Prévoyez un emplacement plat et accessible. Nous vérifions avec vous les accès à l’électricité et à l’eau avant l’événement. <span class="todo">À préciser</span></p></details>
     <details><summary>Comment se déroule la réservation ?</summary><p>Vous envoyez votre demande, nous préparons un devis, puis nous choisissons ensemble les recettes. <span class="todo">Acompte et délai à préciser</span></p></details>
     <details><summary>Comment sont calculés les frais de déplacement ?</summary><p>Ils dépendent du lieu de votre événement et figurent dans votre devis. <span class="todo">Tarif à préciser</span></p></details>
@@ -345,7 +307,7 @@ footer .social{margin:16px 0 14px}footer .social a{background:var(--field);color
 
 <footer class="band black">
   <img src="assets/logo-blanc.png" width="920" height="760" alt="Van’Apéro">
-  <div><div class="l"><a href="#forfaits">Forfaits</a><a href="#carte">Carte</a><a href="#devis">Devis et contact</a><a href="#faq">FAQ</a><a href="#legal">Informations légales</a></div>
+  <div><div class="l"><a href="#tarifs">Tarifs</a><a href="#devis">Devis et contact</a><a href="#faq">FAQ</a><a href="#legal">Informations légales</a></div>
   <div class="social"><a href="https://www.instagram.com/vanapero/" target="_blank" rel="noopener" aria-label="Van’Apéro sur Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596478591669" target="_blank" rel="noopener" aria-label="Van’Apéro sur Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 22v-8.6h2.9l.5-3.5h-3.4V7.700c0-1 .4-1.700 1.800-1.700H17V2.900C16.600 2.800 15.600 2.700 14.500 2.700c-2.700 0-4.400 1.600-4.400 4.500v2.700H7.100v3.500h3V22z"/></svg></a></div>
   <p>L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p><p>© <span id="y">2026</span> Van’Apéro</p></div>
 </footer>
@@ -357,18 +319,6 @@ footer .social{margin:16px 0 14px}footer .social a{background:var(--field);color
   const menu = o => { links.classList.toggle('open', o); burger.setAttribute('aria-expanded', o); };
   burger.onclick = () => menu(!links.classList.contains('open'));
   links.onclick = e => { if (e.target.closest('a')) menu(false); };
-
-  const packs = [...document.querySelectorAll('.packs article')];
-  const estimate = () => {
-    const n = +$('g').value; $('go').textContent = n;
-    for (const a of packs) {
-      const raw = n * a.dataset.p, b = document.createElement('b');
-      b.textContent = Math.max(500, raw).toLocaleString('fr-BE') + ' €';
-      a.querySelector('.t').replaceChildren(b, raw < 500 ? 'Minimum de facturation, hors déplacement' : `Estimation pour ${n} invités, hors déplacement`);
-    }
-  };
-  $('g').oninput = estimate; estimate();
-  packs.forEach((a, i) => a.querySelector('.btn').addEventListener('click', () => { $('duree').selectedIndex = i + 1; $('inv').value = $('g').value; }));
 
   $('quote').onsubmit = e => {
     e.preventDefault();
